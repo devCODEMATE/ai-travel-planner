@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Travel Planner</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="brand-icon">✈️</div>
+        <div>
+          <h1>AI Travel Planner</h1>
+          <p class="subtitle">
+            A simple AI planning demo using goal-oriented decision-making.
+          </p>
+        </div>
+      </div>
+
+      <div class="hero-visual">🌍</div>
+    </header>
+
+    <section class="card controls-card">
+      <h2>📍 Choose a Destination</h2>
+
+      <select id="destination">
+        <option value="">-- Select destination --</option>
+        <option value="Italy">Italy</option>
+        <option value="Japan">Japan</option>
+        <option value="Canada">Canada</option>
+      </select>
+
+      <div class="button-row">
+        <button id="generateBtn">✨ Generate Travel Plan</button>
+        <button id="resetBtn" class="secondary">↻ Reset</button>
+      </div>
+    </section>
+
+    <section class="card concepts-card">
+      <h2>📖 Planning Concepts</h2>
+
+      <div class="concept-item green">
+        <span class="concept-icon">▶️</span>
+        <div>
+          <strong>Initial State</strong>
+          <p>No travel plan exists.</p>
+        </div>
+      </div>
+
+      <div class="concept-item purple">
+        <span class="concept-icon">🚩</span>
+        <div>
+          <strong>Goal State</strong>
+          <p>Complete travel preparation.</p>
+        </div>
+      </div>
+
+      <div class="concept-item orange">
+        <span class="concept-icon">📋</span>
+        <div>
+          <strong>Actions</strong>
+          <p>Booking, organizing, preparing documents.</p>
+        </div>
+      </div>
+
+      <div class="concept-item blue">
+        <span class="concept-icon">🧩</span>
+        <div>
+          <strong>Hierarchical Planning</strong>
+          <p>Large goals are divided into smaller tasks.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card result-card">
+      <h2>📋 Generated Plan</h2>
+
+      <div id="result">
+        Select a destination and generate a travel plan.
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,386 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f8fc;
+  color: #0f172a;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+.header {
+  grid-column: 1 / -1;
+  background: white;
+  border-radius: 0 0 22px 22px;
+  padding: 28px 24px;
+  margin-bottom: 28px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.brand-icon {
+  width: 64px;
+  height: 64px;
+  background: #2563eb;
+  color: white;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  box-shadow: 0 10px 24px rgba(37, 99, 235, 0.28);
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  color: #0f2f66;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #334155;
+  font-size: 1rem;
+}
+
+.hero-visual {
+  font-size: 4rem;
+  margin-left: auto;
+}
+
+.card {
+  background: white;
+  border-radius: 18px;
+  padding: 24px;
+  margin-bottom: 22px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+  border: 1px solid #e2e8f0;
+}
+
+.card h2 {
+  color: #0f2f66;
+  margin-bottom: 18px;
+}
+
+select {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  margin-bottom: 16px;
+  font-size: 1rem;
+  background: white;
+}
+
+.button-row {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  border: none;
+  background: #2563eb;
+  color: white;
+  padding: 13px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 6px 14px rgba(37, 99, 235, 0.25);
+}
+
+button.secondary {
+  background: #64748b;
+  box-shadow: none;
+}
+
+.concepts-card h2 {
+  color: #075985;
+}
+
+.concept-item {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  padding: 16px;
+  border: 1px solid #e2e8f0;
+  border-bottom: none;
+}
+
+.concept-item:first-of-type {
+  border-radius: 14px 14px 0 0;
+}
+
+.concept-item:last-of-type {
+  border-bottom: 1px solid #e2e8f0;
+  border-radius: 0 0 14px 14px;
+}
+
+.concept-icon {
+  width: 54px;
+  height: 54px;
+  min-width: 54px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+}
+
+.concept-item.green .concept-icon {
+  background: #dcfce7;
+}
+
+.concept-item.purple .concept-icon {
+  background: #f3e8ff;
+}
+
+.concept-item.orange .concept-icon {
+  background: #ffedd5;
+}
+
+.concept-item.blue .concept-icon {
+  background: #dbeafe;
+}
+
+.concept-item strong {
+  color: #0f2f66;
+}
+
+.concept-item p {
+  margin-top: 4px;
+  color: #334155;
+  line-height: 1.4;
+}
+
+.result-card {
+  border-top: 5px solid #2563eb;
+}
+
+.plan-box {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.plan-box h3 {
+  color: #0f2f66;
+  margin-bottom: 10px;
+}
+
+.goal-box {
+  background: #ecfdf5;
+  border: 1px solid #bbf7d0;
+  border-left: 7px solid #16a34a;
+  border-radius: 14px;
+  padding: 16px;
+  font-weight: bold;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.goal-icon {
+  font-size: 1.8rem;
+}
+
+.task-card {
+  background: #f8fafc;
+  border-radius: 16px;
+  padding: 18px;
+  border: 1px solid #dbeafe;
+  box-shadow: 0 5px 14px rgba(15, 23, 42, 0.06);
+  display: grid;
+  grid-template-columns: 42px 72px 1fr;
+  align-items: center;
+  gap: 18px;
+}
+
+.task-card.blue {
+  border-left: 7px solid #2563eb;
+}
+
+.task-card.green {
+  border-left: 7px solid #16a34a;
+}
+
+.task-card.orange {
+  border-left: 7px solid #f97316;
+}
+
+.task-card.purple {
+  border-left: 7px solid #7c3aed;
+}
+
+.step-number {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.task-card.blue .step-number {
+  background: #2563eb;
+}
+
+.task-card.green .step-number {
+  background: #16a34a;
+}
+
+.task-card.orange .step-number {
+  background: #f97316;
+}
+
+.task-card.purple .step-number {
+  background: #7c3aed;
+}
+
+.step-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+}
+
+.task-card.blue .step-icon {
+  background: #dbeafe;
+}
+
+.task-card.green .step-icon {
+  background: #dcfce7;
+}
+
+.task-card.orange .step-icon {
+  background: #ffedd5;
+}
+
+.task-card.purple .step-icon {
+  background: #f3e8ff;
+}
+
+.task-content h4 {
+  color: #0f2f66;
+  margin-bottom: 10px;
+  font-size: 1.05rem;
+}
+
+.task-card.green .task-content h4 {
+  color: #15803d;
+}
+
+.task-card.orange .task-content h4 {
+  color: #ea580c;
+}
+
+.task-card.purple .task-content h4 {
+  color: #6d28d9;
+}
+
+.task-content ul {
+  padding-left: 20px;
+}
+
+.task-content li {
+  margin-bottom: 6px;
+}
+
+.planning-note {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-left: 7px solid #0ea5e9;
+  border-radius: 16px;
+  padding: 18px;
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.note-icon {
+  font-size: 1.7rem;
+}
+
+.empty-state {
+  background: #fef2f2;
+  border-left: 7px solid #dc2626;
+  padding: 16px;
+  border-radius: 14px;
+}
+
+@media (min-width: 900px) {
+  .container {
+    display: grid;
+    grid-template-columns: 360px 1fr;
+    gap: 22px;
+  }
+
+  .controls-card {
+    grid-column: 1;
+  }
+
+  .concepts-card {
+    grid-column: 1;
+  }
+
+  .result-card {
+    grid-column: 2;
+    grid-row: 2 / span 3;
+  }
+}
+
+@media (max-width: 700px) {
+  .container {
+    padding: 20px 14px;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header h1 {
+    font-size: 2rem;
+  }
+
+  .hero-visual {
+    display: none;
+  }
+
+  .button-row {
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  .task-card {
+    grid-template-columns: 1fr;
+  }
+
+  .step-number,
+  .step-icon {
+    margin-bottom: 6px;
+  }
+}
