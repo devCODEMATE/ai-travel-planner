@@ -8,7 +8,7 @@ This project demonstrates how AI systems can decompose large goals into smaller 
 
 ## 🚀 Live Demo
 
-👉 [View the app](PEGÁ_ACÁ_TU_LINK_DE_GITHUB_PAGES)
+👉 [View the app](https://devcodemate.github.io/ai-travel-planner/)
 
 ---
 
